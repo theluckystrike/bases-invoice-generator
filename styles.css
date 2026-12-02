@@ -1,0 +1,79 @@
+.big-modal {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.big-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.big-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.big-kpi-card {
+	padding: 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+}
+
+.big-kpi-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.big-kpi-value {
+	font-size: 1.15em;
+	font-weight: 600;
+	margin-top: 2px;
+}
+
+.big-banner {
+	padding: 8px 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary-alt);
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	margin-bottom: 10px;
+}
+
+.big-section {
+	margin-top: 10px;
+}
+
+.big-invoice-row,
+.big-currency-row {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 6px 0;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.big-invoice-id,
+.big-currency-code {
+	font-weight: 600;
+}
+
+.big-invoice-meta,
+.big-currency-meta,
+.big-empty {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.big-status-badge {
+	display: inline-block;
+	padding: 1px 6px;
+	border-radius: var(--radius-s);
+	background: var(--background-modifier-hover);
+	font-size: var(--font-ui-smaller);
+	margin-left: 6px;
+}

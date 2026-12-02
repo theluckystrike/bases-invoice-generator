@@ -1,0 +1,24 @@
+{
+	"id": "bases-invoice-generator",
+	"name": "Bases Invoice Generator",
+	"version": "1.0.0",
+	"changes": [
+		"Initial public release of Bases Invoice Generator.",
+		"Reads Obsidian Bases .base filters and Markdown frontmatter rows for client billing.",
+		"Assigns deterministic sequential invoice IDs (INV-YYYY-NNNN) with subtotal, discount, and tax math."
+	],
+	"tip": "Run Open invoice generator from the command palette to review sequential client invoices, tax totals, and balances.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Bases Invoice Generator is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "bases-time-tracker",
+			"name": "Bases Time Tracker",
+			"blurb": "Log billable hours and Pomodoro sessions directly into Bases rows with daily and weekly rollups."
+		},
+		{
+			"id": "bases-inventory-catalog",
+			"name": "Bases Inventory Catalog",
+			"blurb": "Track SKUs, stock locations, low-stock alerts, and inventory valuation over Bases files."
+		}
+	]
+}
