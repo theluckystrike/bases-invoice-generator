@@ -1,11 +1,11 @@
 {
-	"id": "bases-invoice-generator",
-	"name": "Bases Invoice Generator",
-	"version": "1.0.0",
-	"minAppVersion": "1.13.4",
-	"description": "Generate sequential client invoices from Bases rows with tax math, discounts, and Pro multi-currency CSV ledger export.",
-	"author": "Michael Lip",
-	"authorUrl": "https://github.com/theluckystrike",
-	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
-	"isDesktopOnly": false
+  "id": "bases-invoice-generator",
+  "name": "Bases Invoice Generator",
+  "version": "1.0.1",
+  "minAppVersion": "1.13.4",
+  "description": "Generate sequential client invoices from Bases rows with tax math, discounts, and Pro multi-currency CSV ledger export.",
+  "author": "Michael Lip",
+  "authorUrl": "https://github.com/theluckystrike",
+  "fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+  "isDesktopOnly": false
 }
